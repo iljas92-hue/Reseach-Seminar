@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_59b19df5672335e8ca5e44eb3d9fe31f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_59b19df5672335e8ca5e44eb3d9fe31f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_59b19df5672335e8ca5e44eb3d9fe31f = L.map(
+                "map_59b19df5672335e8ca5e44eb3d9fe31f",
+                {
+                    center: [48.2082, 16.3738],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e5a654fc4f1700dcd4070894ca0de4b9 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e5a654fc4f1700dcd4070894ca0de4b9.addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            var circle_marker_e9e4eec5917f1fca0104425988f2bb5d = L.circleMarker(
+                [48.2085, 16.3731],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_e9e4eec5917f1fca0104425988f2bb5d.bindTooltip(
+                `<div>
+                     
+    <b>Stephansplatz</b><br>
+    District: 1<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c32e422b94c21ae7afcc8e7ef75df89a = L.circleMarker(
+                [48.2116, 16.3777],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_c32e422b94c21ae7afcc8e7ef75df89a.bindTooltip(
+                `<div>
+                     
+    <b>Schwedenplatz</b><br>
+    District: 1<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e77e291eb7c2bd5d471ecba2b73f2a1a = L.circleMarker(
+                [48.2003, 16.369],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_e77e291eb7c2bd5d471ecba2b73f2a1a.bindTooltip(
+                `<div>
+                     
+    <b>Karlsplatz</b><br>
+    District: 4<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cbf559d857780f74287fe877f72a58c0 = L.circleMarker(
+                [48.2132, 16.3766],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_cbf559d857780f74287fe877f72a58c0.bindTooltip(
+                `<div>
+                     
+    <b>Donaukanal</b><br>
+    District: 1<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1c14ab8105e775528ceafc43ed5d12b8 = L.circleMarker(
+                [48.2033, 16.358],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_1c14ab8105e775528ceafc43ed5d12b8.bindTooltip(
+                `<div>
+                     
+    <b>MuseumsQuartier</b><br>
+    District: 7<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3bed3c198bab742ffaf2bb7d8a9e8064 = L.circleMarker(
+                [48.2043, 16.3806],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_3bed3c198bab742ffaf2bb7d8a9e8064.bindTooltip(
+                `<div>
+                     
+    <b>Stadtpark</b><br>
+    District: 3<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_13795d914bedb0dadf5c077349cc19ea = L.circleMarker(
+                [48.211, 16.3391],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_13795d914bedb0dadf5c077349cc19ea.bindTooltip(
+                `<div>
+                     
+    <b>Gürtel / Josefstädter Straße</b><br>
+    District: 8<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3932a03ee22c6c7d62436571b961b66b = L.circleMarker(
+                [48.1969, 16.337],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_3932a03ee22c6c7d62436571b961b66b.bindTooltip(
+                `<div>
+                     
+    <b>Westbahnhof</b><br>
+    District: 15<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_613700df154cc505760f6b301fa2a36f = L.circleMarker(
+                [48.2039, 16.3372],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_613700df154cc505760f6b301fa2a36f.bindTooltip(
+                `<div>
+                     
+    <b>Burggasse-Stadthalle</b><br>
+    District: 15<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b4bc26290b2ba58a446cb8e9d7312b01 = L.circleMarker(
+                [48.1847, 16.3359],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_b4bc26290b2ba58a446cb8e9d7312b01.bindTooltip(
+                `<div>
+                     
+    <b>Längenfeldgasse</b><br>
+    District: 12<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5e3a442b224f4111c2e251126ab82407 = L.circleMarker(
+                [48.1857, 16.3781],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_5e3a442b224f4111c2e251126ab82407.bindTooltip(
+                `<div>
+                     
+    <b>Hauptbahnhof</b><br>
+    District: 10<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4dd399a6c9f191830c2b84c76e8a0d43 = L.circleMarker(
+                [48.1748, 16.3774],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_4dd399a6c9f191830c2b84c76e8a0d43.bindTooltip(
+                `<div>
+                     
+    <b>Favoritenstraße</b><br>
+    District: 10<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e81087ca1baeaf17cf764e6ea813e700 = L.circleMarker(
+                [48.1808, 16.359],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_e81087ca1baeaf17cf764e6ea813e700.bindTooltip(
+                `<div>
+                     
+    <b>Matzleinsdorfer Platz</b><br>
+    District: 5<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c77610edea8db6149b0253142dd87e7b = L.circleMarker(
+                [48.1696, 16.419],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_c77610edea8db6149b0253142dd87e7b.bindTooltip(
+                `<div>
+                     
+    <b>Simmering</b><br>
+    District: 11<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_58ade35ba18769761bd19ccfd7eda733 = L.circleMarker(
+                [48.1586, 16.3906],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_58ade35ba18769761bd19ccfd7eda733.bindTooltip(
+                `<div>
+                     
+    <b>Laaer Berg</b><br>
+    District: 10<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f4fae63549e5b782eb75b8ca62a72e98 = L.circleMarker(
+                [48.1447, 16.4047],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_f4fae63549e5b782eb75b8ca62a72e98.bindTooltip(
+                `<div>
+                     
+    <b>Oberlaa</b><br>
+    District: 10<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_edbe1fb8e2e27761275ff6c667a379df = L.circleMarker(
+                [48.2188, 16.3915],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_edbe1fb8e2e27761275ff6c667a379df.bindTooltip(
+                `<div>
+                     
+    <b>Praterstern</b><br>
+    District: 2<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c56bc86196bb8de86aed6c9208a92c7d = L.circleMarker(
+                [48.217, 16.4054],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_c56bc86196bb8de86aed6c9208a92c7d.bindTooltip(
+                `<div>
+                     
+    <b>Messe-Prater</b><br>
+    District: 2<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_21be5b12cdd52b78967c46e365a37372 = L.circleMarker(
+                [48.2347, 16.4167],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_21be5b12cdd52b78967c46e365a37372.bindTooltip(
+                `<div>
+                     
+    <b>UNO City</b><br>
+    District: 22<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0c452405263754da937a9f9e98c3eaba = L.circleMarker(
+                [48.242, 16.4354],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_0c452405263754da937a9f9e98c3eaba.bindTooltip(
+                `<div>
+                     
+    <b>Donauzentrum</b><br>
+    District: 22<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_488fc14271c2e3294f1c55a78d8f2002 = L.circleMarker(
+                [48.2268, 16.5085],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_488fc14271c2e3294f1c55a78d8f2002.bindTooltip(
+                `<div>
+                     
+    <b>Seestadt Aspern</b><br>
+    District: 22<br><br>
+
+    Sensor coverage: <b>high</b><br>
+    Data collection: dense_sensor_network<br>
+    Privacy risk: <b>high</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4f9d2bdf7cd349aa1b2c9501f2b7e06d = L.circleMarker(
+                [48.2212, 16.4521],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_4f9d2bdf7cd349aa1b2c9501f2b7e06d.bindTooltip(
+                `<div>
+                     
+    <b>Stadlau</b><br>
+    District: 22<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7b031322d90dc8c532a9bc6be270fa46 = L.circleMarker(
+                [48.257, 16.4002],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_7b031322d90dc8c532a9bc6be270fa46.bindTooltip(
+                `<div>
+                     
+    <b>Floridsdorf</b><br>
+    District: 21<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b45b4c0a2859446261c7bf5ce30d9670 = L.circleMarker(
+                [48.2439, 16.4337],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_b45b4c0a2859446261c7bf5ce30d9670.bindTooltip(
+                `<div>
+                     
+    <b>Kagran</b><br>
+    District: 22<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_17646e88f18b127833a8741126da7518 = L.circleMarker(
+                [48.2786, 16.4486],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_17646e88f18b127833a8741126da7518.bindTooltip(
+                `<div>
+                     
+    <b>Leopoldau</b><br>
+    District: 21<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f2a1178d7c164b7f86fe82fb90e4c52b = L.circleMarker(
+                [48.3006, 16.4169],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_f2a1178d7c164b7f86fe82fb90e4c52b.bindTooltip(
+                `<div>
+                     
+    <b>Stammersdorf</b><br>
+    District: 21<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8eb80abb4b66dd93713511ffbeeb8da0 = L.circleMarker(
+                [48.2118, 16.3116],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_8eb80abb4b66dd93713511ffbeeb8da0.bindTooltip(
+                `<div>
+                     
+    <b>Ottakring</b><br>
+    District: 16<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_697d19b8bc0c3dca8073bedb551f37be = L.circleMarker(
+                [48.1872, 16.2992],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_697d19b8bc0c3dca8073bedb551f37be.bindTooltip(
+                `<div>
+                     
+    <b>Hietzing</b><br>
+    District: 13<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_78bea3335983aae542f6a4c5e1be56d7 = L.circleMarker(
+                [48.1845, 16.3122],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_78bea3335983aae542f6a4c5e1be56d7.bindTooltip(
+                `<div>
+                     
+    <b>Schönbrunn</b><br>
+    District: 13<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>low</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_57bf6530611213ca0b36449100cab8b6 = L.circleMarker(
+                [48.1956, 16.2883],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_57bf6530611213ca0b36449100cab8b6.bindTooltip(
+                `<div>
+                     
+    <b>Penzing</b><br>
+    District: 14<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_49dbbc4517b0344bd4c9ad7481c9bffc = L.circleMarker(
+                [48.24, 16.353],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_49dbbc4517b0344bd4c9ad7481c9bffc.bindTooltip(
+                `<div>
+                     
+    <b>Döbling</b><br>
+    District: 19<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d62c8b8228b4de7a874b0ef2b9643ff8 = L.circleMarker(
+                [48.1749, 16.3338],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_d62c8b8228b4de7a874b0ef2b9643ff8.bindTooltip(
+                `<div>
+                     
+    <b>Meidling Bahnhof</b><br>
+    District: 12<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_39a8f54b9405022e6fcc72395625adc6 = L.circleMarker(
+                [48.1516, 16.3166],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_39a8f54b9405022e6fcc72395625adc6.bindTooltip(
+                `<div>
+                     
+    <b>Alt-Erlaa</b><br>
+    District: 23<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c80885a298ea9d2e171f20667630040f = L.circleMarker(
+                [48.1356, 16.2846],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_c80885a298ea9d2e171f20667630040f.bindTooltip(
+                `<div>
+                     
+    <b>Liesing</b><br>
+    District: 23<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f1e4c5cc0ffba0707b3f90eff1dbf4a6 = L.circleMarker(
+                [48.1508, 16.3541],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_f1e4c5cc0ffba0707b3f90eff1dbf4a6.bindTooltip(
+                `<div>
+                     
+    <b>Inzersdorf</b><br>
+    District: 23<br><br>
+
+    Sensor coverage: <b>low</b><br>
+    Data collection: limited_sensor_coverage<br>
+    Privacy risk: <b>unknown_bias</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a6cf23f45f4280f47dfc8203434b2c3b = L.circleMarker(
+                [48.1663, 16.3499],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_59b19df5672335e8ca5e44eb3d9fe31f);
+        
+    
+            circle_marker_a6cf23f45f4280f47dfc8203434b2c3b.bindTooltip(
+                `<div>
+                     
+    <b>Wienerberg</b><br>
+    District: 10<br><br>
+
+    Sensor coverage: <b>medium</b><br>
+    Data collection: aggregated_sensor_data<br>
+    Privacy risk: <b>medium</b>
+    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
